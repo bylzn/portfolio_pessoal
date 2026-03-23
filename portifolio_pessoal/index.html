@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio pessoal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <script src="script.js"></script>
+
+
+    <nav class="navegar">
+        <ul class="lista">
+            <li>
+                <a href="#inicio" class="lista_link">Início</a>
+            </li>
+            <li>
+                <a href="#sobre" class="lista_link">sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="lista_link">projetos</a>
+            </li>
+        </ul>
+
+    </nav>
+
+
+    <main id="inicio" class="cabecalho">
+        <img src="img/20250607_163723.jpg" alt="imagem de Gabriel" class="img_perfil">
+        <h1>Gabriel Oliveira</h1>
+        <p class="cabecalho_subtitulo">Desenvolvedor iniciante</p>
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre_titulo">Sobre mim</h2>
+        <div class="sobre_caixa">
+            <p class="sobre_paragrafo">
+                Sou um desenvolvedor iniciante apaixonado por tecnologia e atualmente estudante de Sistemas de Informação. Estou em constante aprendizado, buscando aprimorar minhas habilidades em desenvolvimento web e programação, com foco na criação de soluções práticas e eficientes.
+                Estou aberto a oportunidades, desafios e experiências que ajudar o meu crescimento profissional na área de tecnologia.
+            </p>
+        </div>
+    </section>
+
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos_titulo">Meus projetos</h2>
+        <div class="projetos_caixa">
+    <a href="https://bylzn.github.io/Aula_CSS/" target="_blank" class="projetos_card">
+        <img src="img/file_000000007b30720e97dc4035d611c25c.png" alt="projeto_1" class="projetos_imagem">
+        <div class="texto_projetos">
+            <h3 class="info_projetos">Projeto TechCommit</h3>
+            <p class="paragrafo_projetos">Projeto de um site criado para uma empresa fictícia de tecnologia,
+            cujo objetivo é convidar devs e profissionais de TI para um encontro de debate sobre tecnologia.</p>
+        </div>
+   </a>
+
+   <a href="https://bylzn.github.io/layout_youtube/" target="_blank" class="projetos_card">
+    <img src="img/file_000000008c20720e980284da9891b674.png" alt="projeto_2" class="projetos_imagem">
+    <div class="texto_projetos">
+        <h3 class="info_projetos">Página do Youtube</h3>
+        <p class="paragrafo_projetos">Projeto com o objetivo de replicar a página web do Youtube o mais
+        fiel possível.</p>
+    </div>
+</a>
+    </div>
+
+
+        </div>
+    </section>
+
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos_titulo">contato</h2>
+
+        <div class="formulario_contato" id="formulario">
+            <div class="grupo_formulario">
+                <input placeholder="nome" class="campo_formulario">
+            </div>
+
+            <div class="grupo_formulario">
+                <textarea placeholder="Digite sua mensagem" class="campo_formulario"></textarea>
+            </div>
+
+            <button type="button" class="botao_formulario" id="botao">Enviar mensagem</button>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
